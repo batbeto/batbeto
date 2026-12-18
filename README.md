@@ -1,19 +1,79 @@
-<h1 align="center">Hi 👋, I'm Adalberto Silva</h1>
-<h3 align="center">A passionate developer from Brazil</h3>
+# 👋 Hi, I'm Adalberto Silva
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=batbeto&label=Profile%20views&color=0e75b6&style=flat" alt="batbeto" /> </p>
+### Software Developer | .NET | Business Intelligence | AI Integration
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=batbeto" alt="batbeto" /></a> </p>
+🇧🇷 Based in Brazil
 
+I build software solutions focused on solving real business problems. My work involves business management systems, data intelligence, desktop and mobile applications, database architecture, and AI-powered workflows.
 
-- 💬 Ask me about **TypeScript**
+I'm particularly interested in transforming complex business processes into practical, reliable, and intuitive software.
 
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/master/icons/mathworks.svg" alt="matlab" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-3.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### 🚀 What I Do
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=batbeto&show_icons=true&locale=en&layout=compact" alt="batbeto" /></p>
+- 🏢 **Business Systems:** Developing management solutions for retail, wholesale, and service businesses.
+- 📊 **Business Intelligence:** Building interactive dashboards, data analysis, and business intelligence solutions.
+- 🤖 **AI Integration:** Exploring intelligent assistants and AI agents integrated into existing business applications.
+- 💻 **Software Development:** Creating desktop and mobile applications with a focus on usability and reliability.
+- 🗄️ **Database Engineering:** Designing data structures, integrations, and reliable persistence layers.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=batbeto&show_icons=true&locale=en" alt="batbeto" /></p>
+### 🛠️ Technologies & Tools
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=batbeto&" alt="batbeto" /></p>
+**Languages & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,flutter,dart,ts,js,python,delphi" />
+</p>
+
+**Databases & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql,firebase,docker,linux,aws" />
+</p>
+
+**Frontend & Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,git,github,postman,vscode,visualstudio" />
+</p>
+
+**Business Intelligence**
+
+- DevExpress Dashboard
+- SQL Analytics
+- Data Modeling
+- Dashboard Design
+- Business Data Integration
+
+### 💡 Current Interests
+
+- AI-powered business applications
+- Intelligent assistants for business workflows
+- Modern desktop and mobile architecture
+- Business intelligence and data-driven decisions
+- Software usability and system reliability
+- Scalable application architecture
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=batbeto&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=batbeto&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=batbeto&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 📫 Let's Connect
+
+<p>
+  <a href="https://github.com/batbeto">
+    <img src="https://img.shields.io/badge/GitHub-batbeto-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+**Building software that makes business simpler, smarter, and more efficient.**
