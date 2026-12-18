@@ -1,22 +1,21 @@
 # 👋 Hi, I'm Adalberto Silva
 
-### Software Developer | .NET | Business Intelligence | AI Integration
+### AI Specialist | Data Analyst | Software Developer
 
-🇧🇷 Based in Brazil
+🇧🇷 Brazil
 
-I build software solutions focused on solving real business problems. My work involves business management systems, data intelligence, desktop and mobile applications, database architecture, and AI-powered workflows.
+AI specialist with **10 years of experience in the technology market**, combining artificial intelligence, data analysis, business intelligence, and software engineering to develop intelligent solutions for real-world business challenges.
 
-I'm particularly interested in transforming complex business processes into practical, reliable, and intuitive software.
+My work focuses on transforming data into strategic insights, integrating AI into business applications, automating processes, and building software that makes organizations smarter and more efficient.
 
----
+### 🚀 Areas of Expertise
 
-### 🚀 What I Do
-
-- 🏢 **Business Systems:** Developing management solutions for retail, wholesale, and service businesses.
-- 📊 **Business Intelligence:** Building interactive dashboards, data analysis, and business intelligence solutions.
-- 🤖 **AI Integration:** Exploring intelligent assistants and AI agents integrated into existing business applications.
-- 💻 **Software Development:** Creating desktop and mobile applications with a focus on usability and reliability.
-- 🗄️ **Database Engineering:** Designing data structures, integrations, and reliable persistence layers.
+- 🤖 **Artificial Intelligence:** AI integration, intelligent assistants, AI agents, automation, and applied AI solutions.
+- 📊 **Data Analytics:** Data analysis, business intelligence, KPI monitoring, and data-driven decision-making.
+- 📈 **Business Intelligence:** Interactive dashboards, performance indicators, reporting, and business analytics.
+- 💻 **Software Engineering:** Architecture and development of desktop, web, and mobile applications.
+- 🗄️ **Database Engineering:** SQL, PostgreSQL, data modeling, database optimization, and integrations.
+- 🏢 **Business Technology:** Digital transformation and intelligent solutions for retail, wholesale, and service businesses.
 
 ### 🛠️ Technologies & Tools
 
@@ -26,10 +25,19 @@ I'm particularly interested in transforming complex business processes into prac
   <img src="https://skillicons.dev/icons?i=cs,dotnet,flutter,dart,ts,js,python,delphi" />
 </p>
 
+**AI & Data Intelligence**
+
+- Artificial Intelligence & AI Agents
+- LLM Integration
+- Intelligent Business Automation
+- Data Analytics
+- Business Intelligence
+- Predictive Analytics
+
 **Databases & Infrastructure**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql,firebase,docker,linux,aws" />
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql,docker,linux,aws" />
 </p>
 
 **Frontend & Development Tools**
@@ -38,22 +46,19 @@ I'm particularly interested in transforming complex business processes into prac
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,git,github,postman,vscode,visualstudio" />
 </p>
 
-**Business Intelligence**
+**Business Intelligence Platforms**
 
 - DevExpress Dashboard
 - SQL Analytics
 - Data Modeling
-- Dashboard Design
-- Business Data Integration
+- Interactive Dashboards
+- Business Performance Analysis
 
-### 💡 Current Interests
+### 🧠 What Drives Me
 
-- AI-powered business applications
-- Intelligent assistants for business workflows
-- Modern desktop and mobile architecture
-- Business intelligence and data-driven decisions
-- Software usability and system reliability
-- Scalable application architecture
+I believe artificial intelligence becomes truly valuable when it solves practical problems.
+
+I'm particularly interested in developing AI-powered business systems, intelligent assistants, data-driven platforms, and solutions that connect technology with real business needs.
 
 ### 📊 GitHub Statistics
 
@@ -66,8 +71,6 @@ I'm particularly interested in transforming complex business processes into prac
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=batbeto&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
 ### 📫 Let's Connect
 
 <p>
@@ -76,4 +79,4 @@ I'm particularly interested in transforming complex business processes into prac
   </a>
 </p>
 
-**Building software that makes business simpler, smarter, and more efficient.**
+**Artificial Intelligence. Data Intelligence. Software Engineering. Real Business Impact.**
